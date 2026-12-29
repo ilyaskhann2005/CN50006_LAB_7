@@ -1,8 +1,5 @@
 {
-  "name": "week1-first-javascript-program",
-  "version": "1.0.0",
-  "description": "CN5006 Week 1: first JavaScript programs",
-  "main": "index.js",
-  "scripts": { "start": "node index.js" },
-  "dependencies": { "prompt-sync": "*" }
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
 }

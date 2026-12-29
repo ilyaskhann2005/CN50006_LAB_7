@@ -1,10 +1,17 @@
 {
-  "name": "week4-react-jsx-props",
-  "private": true,
+  "name": "week4",
   "version": "1.0.0",
-  "author": "Muhammad Ilyas (u2997352)",
+  "description": "",
+  "license": "ISC",
+  "author": "",
   "type": "module",
-  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview" },
-  "dependencies": { "react": "*", "react-dom": "*" },
-  "devDependencies": { "@vitejs/plugin-react": "*", "vite": "*" }
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "^7.7.0",
+    "mongoose": "^9.11.2"
+  }
 }

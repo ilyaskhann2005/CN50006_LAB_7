@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CN5006 Web and Mobile Application Development: Labs 1 to 11
 
 **Name:** Muhammad Ilyas  **Student ID:** u2997352
@@ -168,3 +169,6 @@ Put the link in your portfolio.
 - Screenshots must show the **code, the terminal output and the system date/time**. Marks are given only with evidence of execution.
 - Week 3 file name format: `LabGroup_StudentID_LabtutorName.pdf`.
 - Write the reflections in your own words (see each week's README).
+=======
+# CN50006_LAB_7
+>>>>>>> 07c21580c411ee65676d81be9e92bc543b9cab6d
