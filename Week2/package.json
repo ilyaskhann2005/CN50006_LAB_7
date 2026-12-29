@@ -1,0 +1,11 @@
+{
+  "name": "week2-mongodb-compass-aggregation",
+  "version": "1.0.0",
+  "description": "CN5006 Week 2: MongoDB Compass CRUD and aggregation",
+  "main": "aggregations.js",
+  "scripts": {
+    "import": "node importCsv.js",
+    "aggregate": "node aggregations.js"
+  },
+  "dependencies": { "mongoose": "*" }
+}

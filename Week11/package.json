@@ -1,0 +1,23 @@
+{
+  "name": "week11-context-vs-redux",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Week 11 lab: React Context API compared with Redux Toolkit",
+  "author": "Muhammad Ilyas (u2997352)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "*",
+    "react": "*",
+    "react-dom": "*",
+    "react-redux": "*"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "*",
+    "vite": "*"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "week9-express-rest-api",
+  "version": "1.0.0",
+  "description": "Week 9 lab: Express REST API connected to MongoDB with Mongoose",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Muhammad Ilyas (u2997352)",
+  "license": "ISC",
+  "dependencies": {
+    "express": "*",
+    "mongoose": "*"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "week8-mongoose-crud",
+  "version": "1.0.0",
+  "description": "Week 8 lab: MongoDB CRUD operations with Mongoose",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Muhammad Ilyas (u2997352)",
+  "license": "ISC",
+  "dependencies": {
+    "mongoose": "*"
+  }
+}

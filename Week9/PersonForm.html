@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Person Form</title>
+</head>
+<body bgcolor="beige">
+    <h2>Add an Employee</h2>
+
+    <!-- The action is the POST route that handles the data -->
+    <form action="/insertOne" method="POST">
+
+        Name: <input name="name" type="text" required /> <br /><br />
+        Age: <input name="age" type="number" /> <br /><br />
+
+        Gender:
+        <select name="gender">
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select>
+        <br /><br />
+
+        Salary: <input name="salary" type="number" /> <br /><br />
+
+        <input type="submit" value="Submit" />
+    </form>
+</body>
+</html>
